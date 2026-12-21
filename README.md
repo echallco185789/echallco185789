@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Challco ELmer 👋
 
-<!--
-**echavez151/echavez151** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador en formación enfocado en **Java**, **PL/SQL** y **desarrollo web**.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías
+- Lenguajes: Java, SQL / PL/SQL, (basico)
+- Herramientas: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Qué estoy haciendo ahora
+- Construyendo proyectos prácticos y mejorando mi base en estructuras de datos y bases de datos.
+
+### 📫 Contacto
+- Correo: elmerluis45@gmail.com
